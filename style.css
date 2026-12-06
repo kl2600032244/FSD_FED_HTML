@@ -1,0 +1,130 @@
+/*============ GLOBAL RESET ============ */
+/* Removes default browser spacing and uses border-box sizing*/
+* {
+box-sizing: border-box;
+margin: 0 ;
+padding: 0 ;
+}
+
+/* Enables smooth scrolling when navigation links are clicks*/
+html {
+scroll-behaviour: smooth;
+}
+
+/* Main page styling */
+body{
+    background: #08111f;
+    color: rgb(55, 81, 94);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* Applies the same font to form controls */
+button, input, select  {
+    font-family: inherit;
+}
+
+/* =============== BUTTON STYLING =============== */
+
+button {
+     background: rgb(48, 24, 38);
+     border: 0;
+     color: rgb(37, 61, 76);
+     padding: 12px 20px;
+     border-radius: 8px;
+     cursor: pointer;
+     font-weight: bold;
+
+}
+/* Changes button colour when the same mouse moves over it */
+button::hover {
+    background: rgb(32, 74, 65);
+}
+
+/*=================HEADER SECTION===================*/
+/*Creates the top navigation bar*/
+
+.topbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    background: #0f0624;
+    border-bottom: 1px solid rgb(99, 42, 61);
+}
+
+/* Arranges the logo and project name horizontally */
+
+.brand{
+    display:flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* NETHRA logo styling */
+.brand-logo{
+    background: #287ee8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Project title and subtitle*/
+.brand h1 {
+    color: #131cc8;
+    letter-spacing: 3px;
+}
+
+.brand p {
+    font-size: 9px;
+    color: #06254b;
+}
+
+/* Navigation menu layout */
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+/* Navigation link styling */
+
+nav a{
+    color: #3d619c;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* Navigation hover effect */ 
+nav a:hover { 
+    color: #54a5ff; 
+} 
+  
+/* System status and clock layout */ 
+.header-right { 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    color: #39d6a0; 
+    font-size: 11px; 
+} 
+  
+/* Green circle indicating online status */ 
+.online-dot { 
+    width: 9px; 
+    height: 9px; 
+    background: #39d6a0; 
+    border-radius: 50%; 
+} 
+  
+/* Digital clock styling */ 
+#clock { 
+    color: white; 
+    margin-left: 10px; 
+    font-family: monospace; 
+}
+
+/*
